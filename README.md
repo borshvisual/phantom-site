@@ -1,13 +1,13 @@
 # Phantom Client site
 
-Static, dependency-free landing page for Phantom Client 3.1.3 / Minecraft Java 1.21.4.
+Static landing page for Phantom Client 3.1.3, Minecraft Java Edition 1.21.4 with Fabric.
 
-## Preview locally
+## Local preview
 
-Run `python -m http.server 4173` from this folder, then open `http://localhost:4173`.
+From this directory, run: python -m http.server 4173
 
-## Deploy to Cloudflare Pages
+Then open http://localhost:4173.
 
-Create a Pages project with **Upload assets** and upload the contents of this folder. This is a static site: no build command and no build output directory are needed. Cloudflare serves `index.html` from the uploaded root.
+## Cloudflare Pages
 
-The download button points to the bundled JAR in `assets/`. Replace that file when you publish a newer release.
+This is a static site. For a Direct Upload deployment, upload the contents of this folder so index.html is at the root. No build command or output directory is needed. Replace assets/PhantomClient-3.1.3.jar when preparing a newer release.
