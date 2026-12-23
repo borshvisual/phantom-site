@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="t">
+<title id="t">Phantom Client mark</title>
+<defs><linearGradient id="g" x1="12" y1="10" x2="84" y2="88"><stop stop-color="#d9c0ff"/><stop offset="1" stop-color="#9a6bff"/></linearGradient><linearGradient id="b" x1="8" y1="4" x2="88" y2="92"><stop stop-color="#24183b"/><stop offset="1" stop-color="#0d0a16"/></linearGradient></defs>
+<rect x="3" y="3" width="90" height="90" rx="25" fill="url(#b)"/><rect x="3.75" y="3.75" width="88.5" height="88.5" rx="24.25" fill="none" stroke="#d2b9ff" stroke-opacity=".18" stroke-width="1.5"/>
+<path d="M28 70V26h24.5c13 0 20.5 7.3 20.5 18.2S65.5 62.5 52.5 62.5H42V70H28Zm14-19.3h9.2c5.3 0 8.2-2.2 8.2-6.5s-2.9-6.6-8.2-6.6H42v13.1Z" fill="url(#g)"/><path d="m68 66.5 9 3.5-9 3.5-3.5 9-3.5-9-8.5-3.5 8.5-3.5 3.5-8.5 3.5 8.5Z" fill="#e4d4ff"/></svg>
+
